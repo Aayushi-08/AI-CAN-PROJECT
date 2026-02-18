@@ -1,0 +1,15 @@
+logging:
+  level: INFO
+  file: app.log
+
+paths:
+  dbc: data/synthetic.dbc
+  log: data/synthetic_log.csv
+
+ai:
+  contamination: 0.05
+
+  health_weight_anomaly: 0.4
+  health_weight_drift: 0.2
+  health_weight_threshold: 0.2
+  health_weight_timeout: 0.2
